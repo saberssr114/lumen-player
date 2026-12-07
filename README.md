@@ -80,7 +80,7 @@ Two double-clickable helpers live in the project root:
 
 ```powershell
 cd lumen-player/build installer.bat
-we have more update is not full now jast text
+we have more update is not full now jast test
 npm install
 ```
 
