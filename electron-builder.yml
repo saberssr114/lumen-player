@@ -1,0 +1,51 @@
+appId: com.lumen.player
+productName: Lumen
+copyright: Copyright © 2026 Lumen
+
+directories:
+  buildResources: build
+  output: release
+
+files:
+  - out/**/*
+  - package.json
+
+extraResources:
+  - from: build
+    to: .
+    filter:
+      - icon.ico
+      - icon.png
+      - tray.png
+      - MediaBridge.exe
+
+asar: true
+compression: normal
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+  publisherName: Lumen
+  artifactName: Lumen-Setup-${version}.${ext}
+  legalTrademarks: Lumen
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: always
+  createStartMenuShortcut: true
+  shortcutName: Lumen
+  uninstallDisplayName: Lumen
+  deleteAppDataOnUninstall: false
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+  installerSidebar: build/installerSidebar.bmp
+  runAfterFinish: true
+
+fileAssociations: []
