@@ -4,7 +4,7 @@ A frameless, glassy **Spotify mini-player for Windows**. Lumen floats on your de
 
 Built with **Electron 33 + React 18 + TypeScript + Vite + Framer Motion**, with a small C# bridge for the Windows media session. Packaged as a Windows NSIS installer.
 
-![alt text](<img width="768" height="656" alt="logo" src="https://github.com/user-attachments/assets/3c28e406-a7b2-4daf-92f4-e9c4082b9e85" />
+![alt text](logo.png)
 )
 
 ---
