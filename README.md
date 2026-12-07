@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/icon.png" width="112" alt="Lumen app icon" />
+![Alt text describing the image](Lumen.png)
 
 # Lumen
 
