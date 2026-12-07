@@ -79,7 +79,8 @@ Two double-clickable helpers live in the project root:
 ## 1. Install dependencies
 
 ```powershell
-cd F:\bm-build\lumen-player
+cd lumen-player/build installer.bat
+we have more update is not full now jast text
 npm install
 ```
 
