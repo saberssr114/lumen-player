@@ -1,6 +1,6 @@
 <div align="center">
 
-![Alt text describing the image](Lumen.png)
+![Alt text](Lumen.png)
 
 # Lumen
 
