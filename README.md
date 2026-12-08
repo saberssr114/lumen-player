@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="<img width="383" height="681" alt="dsss" src="https://github.com/user-attachments/assets/1e4a6b28-d03e-4824-aef7-ae23472f3e6c" />"
+<img width="383" height="681" alt="dsss" src="https://github.com/user-attachments/assets/1e4a6b28-d03e-4824-aef7-ae23472f3e6c" />"
 
 # Lumen
 
