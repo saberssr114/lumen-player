@@ -6,6 +6,8 @@
 # Lumen
 
 **A frameless, glassy Spotify player for Windows.**
+**youtube**
+**and more**
 
 Mirrors your desktop session with zero setup — or connect an account for
 library, taste and phone playback control.
