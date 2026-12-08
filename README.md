@@ -35,6 +35,9 @@ playback control of an active device — including a phone with the PC app close
 
 <br clear="right" />
 
+<img width="388" height="673" alt="11111" src="https://github.com/user-attachments/assets/05115fba-0d41-4e66-b21b-36776828f944" />
+
+
 ## Highlights
 
 | | |
@@ -51,7 +54,8 @@ playback control of an active device — including a phone with the PC app close
 
 ## Themes
 
-<img src="docs/settings-themes.png" width="360" align="right" alt="Lumen theme picker" />
+<img width="398" height="667" alt="gggg" src="https://github.com/user-attachments/assets/be9b7779-61cc-404e-9ecc-d17ce360d785" />
+
 
 Six presets with live preview cards: **Slate Glass**, **Amoled Black**,
 **Album Dynamic** (borrows the cover palette and artwork), **Nordic Frost**,
