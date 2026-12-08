@@ -21,9 +21,7 @@ library, taste and phone playback control.
 </div>
 
 ---
-
-<img <img width="383" height="681" alt="dsss" src="https://github.com/user-attachments/assets/52bc98ea-1ff1-4700-b7f7-7dac860e219e" />
-/>
+<img width="383" height="681" alt="dsss" src="https://github.com/user-attachments/assets/52bc98ea-1ff1-4700-b7f7-7dac860e219e" />
 
 Lumen floats on your desktop as a rounded slate-glass card. It reads the
 **Windows System Media Transport Controls** session that Spotify publishes, so
